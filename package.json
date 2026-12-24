@@ -46,8 +46,8 @@
     "react-share": "^5.2.2",
     "react-syntax-highlighter": "^16.0.0",
     "remark-frontmatter": "^5.0.0",
-    "remark-mdx-frontmatter": "^5.2.0",
-    "shadcn": "^4.20.1",
+    "remark-mdx-frontmatter": "^6.0.0",
+    "shadcn": "^4.24.1",
     "swr": "^2.5.1",
     "tailwind-merge": "^3.6.0",
     "tailwindcss-animate": "^1.0.7"
@@ -82,6 +82,9 @@
     "typescript": "^7.0.2",
     "vite": "^8.4.2",
     "vitest": "^5.1.2"
+  },
+  "resolutions": {
+    "@ts-morph/common/minimatch": "^11.0.8"
   },
   "packageManager": "yarn@4.18.0"
 }
